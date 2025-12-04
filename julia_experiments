@@ -1,0 +1,38 @@
+### A Pluto.jl notebook ###
+# v0.20.20
+
+using Markdown
+using InteractiveUtils
+
+# ╔═╡ 42f12e40-cfc3-11f0-ad4d-33f5131d723f
+angle(0)
+
+# ╔═╡ ef5c2ed3-7234-445c-95fe-da5c90e5455d
+sci_int(mantissa, exponent) =
+	Int(mantissa * 10 ^ exponent)
+
+# ╔═╡ 4adccaa0-5b25-4a08-b6d4-6a64854bf0b2
+ceil(Int, 10 * sci_int(64, 6) / sci_int(20, 6))
+
+# ╔═╡ 00000000-0000-0000-0000-000000000001
+PLUTO_PROJECT_TOML_CONTENTS = """
+[deps]
+"""
+
+# ╔═╡ 00000000-0000-0000-0000-000000000002
+PLUTO_MANIFEST_TOML_CONTENTS = """
+# This file is machine-generated - editing it directly is not advised
+
+julia_version = "1.12.1"
+manifest_format = "2.0"
+project_hash = "71853c6197a6a7f222db0f1978c7cb232b87c5ee"
+
+[deps]
+"""
+
+# ╔═╡ Cell order:
+# ╠═42f12e40-cfc3-11f0-ad4d-33f5131d723f
+# ╠═ef5c2ed3-7234-445c-95fe-da5c90e5455d
+# ╠═4adccaa0-5b25-4a08-b6d4-6a64854bf0b2
+# ╟─00000000-0000-0000-0000-000000000001
+# ╟─00000000-0000-0000-0000-000000000002
